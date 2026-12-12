@@ -196,15 +196,19 @@ export default function ContactPage() {
             </h2>
 
             <p className="mb-8 text-lg leading-relaxed text-text-secondary">
-              My updated curriculum vitae will be
-              available for download once the final
-              document has been prepared.
+              Download my current curriculum vitae to learn more
+              about my academic background, practical experience
+              and professional skills.
             </p>
 
-            <span className="inline-flex items-center rounded-full border border-primary px-5 py-2.5 text-sm font-medium text-primary">
-              CV Download Coming Soon
-            </span>
-
+            <a
+            href="/documents/amahle-asiphile-nzama-cv.pdf"
+            download="Amahle_Asiphile_Nzama_CV.pdf"
+            className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-white transition-colors hover:bg-primary-hover"
+            >
+                <FileText size={18} />
+                Download CV
+            </a>              
           </div>
 
         </div>
